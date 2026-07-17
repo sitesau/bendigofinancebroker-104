@@ -1,0 +1,18 @@
+{
+  "wheel_id": 83,
+  "structure": "umbrella",
+  "slug": "bendigofinancebroker-104",
+  "project": "bendigo-finance-broker-costs-b-104",
+  "parent_t1_ref": "bendigofinancebroker-001",
+  "node_role": "feeder",
+  "money_target": "bendigofinancebroker.com.au",
+  "primary_kw": "bendigo finance broker costs",
+  "intended_url": "https://bendigo-finance-broker-costs-b-104.s3.ap-southeast-2.amazonaws.com/index.html",
+  "links": [
+    {
+      "target_url": "https://bendigo-finance-broker-b-150.pages.dev/",
+      "anchor": "bendigo finance broker",
+      "rel": "follow"
+    }
+  ]
+}
